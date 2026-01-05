@@ -2,22 +2,54 @@
 
 Welcome to the comprehensive documentation for Bug-Free Umbrella - a collection of 260+ PowerShell scripts for enterprise IT management!
 
-> **Latest Release:** v2.1.0 "Rainbow" 🌈 - Quality & Reliability improvements!
+> **Latest Release:** [v3.0.3 "Drizzle" ☔](../CHANGELOG.md#303---2026-01-04--drizzle---wiki-version-reference-fix) - Wiki version reference fixes!
+>
+> 📋 **[View Full Changelog →](../CHANGELOG.md)** | 📦 **[GitHub Releases](https://github.com/Carme99/bug-free-umbrella/releases)**
 
 ---
 
 ## 🚀 Quick Start
 
 **New here?** Start with these pages:
-- 📖 **[Getting Started](Getting-Started)** - Prerequisites, installation, first steps
+- 🔧 **[Prerequisites](Prerequisites)** - Install required tools and modules
+- 📖 **[Getting Started](Getting-Started)** - Your first steps with the scripts
 - 📍 **[Script Catalog](Script-Catalog)** - Browse all 260+ scripts by category
+- 🎯 **[Common Use Cases](Common-Use-Cases)** - Find scripts by what you need to do
 - 💡 **[Script Examples](Script-Examples)** - See detailed usage examples
-- 🔄 **[Workflows](Workflows)** - Complete step-by-step process guides
-- 🔧 **[Troubleshooting](Troubleshooting)** - Common issues and solutions
+- ❓ **[FAQ](FAQ)** - Frequently asked questions
 
 **Looking for something specific?**
 - 🔍 Use the **search bar** above to find scripts and topics
-- 📑 Check the **sidebar** for quick navigation
+- 📑 Check the **sidebar** for quick navigation between categories
+- 🗺️ Browse the **[Script Catalog](Script-Catalog)** or **[repository folders](https://github.com/Carme99/bug-free-umbrella/tree/main/scripts)**
+
+---
+
+## 🌟 Available Documentation
+
+| Page | Description |
+|------|-------------|
+| **[Prerequisites](Prerequisites)** | Required tools, modules, permissions, and setup |
+| **[Getting Started](Getting-Started)** | Quick start guide for your first scripts |
+| **[Common Use Cases](Common-Use-Cases)** | Find scripts by task or scenario |
+| **[FAQ](FAQ)** | Frequently asked questions and answers |
+| **[Script Catalog](Script-Catalog)** | Complete index of all 260+ scripts |
+| **[Script Examples](Script-Examples)** | Detailed usage examples and code samples |
+| **[Workflows](Workflows)** | End-to-end process guides |
+| **[Troubleshooting](Troubleshooting)** | Common issues and solutions |
+
+### Category Pages
+| Category | Description |
+|----------|-------------|
+| **[Security & Compliance](Security-Compliance)** | 17 scripts for CIS benchmarks, auditing, and compliance |
+| **[Server Management](Server-Management)** | 31 scripts for Windows Server administration |
+| **[Intune Management](Intune-Management)** | 18 scripts for Endpoint Manager and device management |
+| **[Microsoft 365 Services](Microsoft-365-Cloud-Services)** | 17 scripts for M365, Exchange, Teams, SharePoint |
+| **[Proactive Remediations](Proactive-Remediations)** | 15 auto-fix script pairs for common device issues |
+| **[Winget Updates](Winget-Updates)** | 40+ application auto-update templates |
+| **[Azure Virtual Desktop](Azure-Virtual-Desktop)** | AVD deployment and image building guides |
+| **[Azure Compute Gallery Image Builder](Azure-Compute-Gallery-Image-Builder)** | Interactive ACG workflow |
+| **[Intune Sync Guide](Intune-Sync-Guide)** | Sync status troubleshooting |
 
 ---
 
@@ -29,134 +61,169 @@ Welcome to the comprehensive documentation for Bug-Free Umbrella - a collection 
 | **Categories** | 20 |
 | **Proactive Remediations** | 14 pairs (28 scripts) |
 | **Winget App Templates** | 40+ applications |
-| **Latest Release** | v2.1.0 "Rainbow" 🌈 |
-| **Wiki Pages** | 9 (more coming soon!) |
-
----
-
-## 📚 Available Documentation
-
-### Core Pages
-| Page | Description |
-|------|-------------|
-| **[Getting Started](Getting-Started)** | Quick start guide with 4 role-based paths |
-| **[Script Catalog](Script-Catalog)** | Complete index of all 260+ scripts organized by category |
-| **[Script Examples](Script-Examples)** | Detailed usage examples with real-world scenarios |
-| **[Workflows](Workflows)** | End-to-end process guides for common tasks |
-| **[Troubleshooting](Troubleshooting)** | Common issues and solutions for all script types |
-| **[Intune Sync Guide](Intune-Sync-Guide)** | User group to device group synchronization |
-| **[Wiki Setup](WIKI-SETUP)** | Deployment and maintenance guide for this wiki |
+| **Latest Release** | v3.0.3 "Drizzle" ☔ |
+| **Documentation Pages** | Comprehensive wiki! |
 
 ---
 
 ## 🗂️ Browse by Category
 
-The [Script Catalog](Script-Catalog) organizes all 260+ scripts into **20 categories**:
-
 ### ☁️ Cloud & Infrastructure
-- **Cloud Infrastructure** - 15+ scripts for Azure and AWS management
-- **Container Management** - Docker & Kubernetes health checks
-- **API Management** - Azure APIM and API health monitoring
-- **Infrastructure as Code** - Terraform & Bicep validation
-- **Virtualization** - Hyper-V & VMware management
+- **[Azure Virtual Desktop](Azure-Virtual-Desktop)** - AVD deployment and image building
+  - **[Azure Compute Gallery Image Builder](Azure-Compute-Gallery-Image-Builder)** - Interactive ACG workflow
+- Cloud Infrastructure (Azure/AWS) - Coming soon
+- Container Management - Coming soon
+- API Management - Coming soon
+- Infrastructure as Code - Coming soon
 
 ### 🔄 DevOps & Development
-- **DevOps & CI/CD** - Pipeline monitoring (Azure DevOps, GitHub, GitLab)
-- **Database Management** - SQL Server, MySQL, PostgreSQL, MongoDB
+- DevOps & CI/CD - Coming soon
+- Database Management - Coming soon
 
 ### 💼 Microsoft 365 & Enterprise
-- **Microsoft 365 Cloud Services** - 19 scripts for M365 management
-- **Intune Management** - Comprehensive Intune toolkit (18+ scripts)
-- **Email Services** - Exchange Server health and management
+- **[Microsoft 365 Cloud Services](Microsoft-365-Cloud-Services)** - 17 scripts for M365 management
+- **[Intune Management](Intune-Management)** - Comprehensive Intune toolkit (18 scripts)
+  - **[Intune Sync Guide](Intune-Sync-Guide)** - Sync status troubleshooting
+- Email Services - Covered in Microsoft 365 Services page
 
 ### 🔒 Security & Compliance
-- **Advanced Security** - Multi-framework compliance scanning
-- **Security & Compliance** - 12 scripts for security auditing
+- **[Security & Compliance](Security-Compliance)** - 17 scripts for security auditing and CIS benchmarks
 
 ### 🖥️ Server & Infrastructure
-- **Server Management** - 30+ Windows Server administration scripts
-- **Web Services** - IIS health monitoring and optimization
-- **Linux Server** - Linux server management
+- **[Server Management](Server-Management)** - 31 Windows Server administration scripts
+- Web Services - Coming soon
+- Linux Server - Coming soon
 
 ### 🔧 Monitoring & Operations
-- **Monitoring** - System health checks and performance
-- **Network Management** - Network diagnostics and troubleshooting
-- **Print Management** - Print server monitoring
+- Monitoring - Covered in Server Management page
+- Network Management - Covered in Server Management page
+- Print Management - Covered in Server Management page
 
 ### 🖱️ Device Management
-- **Proactive Remediations** - 14 pairs of auto-fix scripts
-- **Winget Updates** - 40+ application auto-update templates
-- **Device Management Tools** - Autopatch, BitLocker, SCCM removal
-
-**[View Full Script Catalog with Descriptions →](Script-Catalog)**
+- **[Proactive Remediations](Proactive-Remediations)** - 15 pairs of auto-fix scripts
+- **[Winget Updates](Winget-Updates)** - 40+ application auto-update templates
+- Device Management Tools - Covered in Proactive Remediations page
 
 ---
 
-## 🌈 What's New in v2.1.0 "Rainbow"
+## 📚 Documentation Sections
 
-The latest release focuses on **quality and reliability**:
+### Getting Started
+- **[Prerequisites](Prerequisites)** - What you need before starting
+- **[Getting Started](Getting-Started)** - Quick start guide
+- **[Common Use Cases](Common-Use-Cases)** - Find scripts by task
+- **[FAQ](FAQ)** - Frequently asked questions
+
+### Script Reference
+- **[Script Catalog](Script-Catalog)** - Complete index of all scripts
+- **[Script Examples](Script-Examples)** - Detailed usage examples
+
+### Category Guides
+- **[Security & Compliance](Security-Compliance)** - CIS benchmarks, auditing, compliance
+- **[Server Management](Server-Management)** - Windows Server administration
+- **[Intune Management](Intune-Management)** - Endpoint Manager and devices
+- **[Microsoft 365 Services](Microsoft-365-Cloud-Services)** - M365, Exchange, Teams, SharePoint
+- **[Proactive Remediations](Proactive-Remediations)** - Auto-fix scripts
+- **[Winget Updates](Winget-Updates)** - Application auto-updates
+- **[Azure Virtual Desktop](Azure-Virtual-Desktop)** - AVD deployment
+- **[Azure Compute Gallery Image Builder](Azure-Compute-Gallery-Image-Builder)** - ACG workflow
+
+### Workflows & Support
+- **[Workflows](Workflows)** - End-to-end process guides
+- **[Troubleshooting](Troubleshooting)** - Common issues and solutions
+- **[Intune Sync Guide](Intune-Sync-Guide)** - Sync troubleshooting
+
+### Coming Soon
+Additional pages planned:
+- Cloud Infrastructure (Azure/AWS)
+- DevOps & CI/CD
+- Container Management
+- Database Management
+- Best practices and architecture guides
+
+### 📋 Project Information
+- **[📋 Full Changelog (CHANGELOG.md)](../CHANGELOG.md)** - Complete version history
+  - [v3.0.3 "Drizzle" ☔](../CHANGELOG.md#303---2026-01-04--drizzle---wiki-version-reference-fix) - Latest patch (wiki fix)
+  - [v3.0.2 "Drizzle" ☔](../CHANGELOG.md#302---2026-01-03--drizzle---documentation-cleanup) - Latest release
+  - [v3.0.1 "Drizzle" ☔](../CHANGELOG.md#301---2025-12-31--drizzle---bug-fix-release)
+  - [v3.0.0 "Hurricane" 🌪️](../CHANGELOG.md#300---2025-12-30--hurricane---repository-restructure)
+  - [v2.2.0 "Shower" 🌧️](../CHANGELOG.md#220---2025-12-28--shower---navigation--usability-improvements)
+- **[Contributing](../CONTRIBUTING.md)** - How to contribute to the project
+- **[Security Policy](../SECURITY.md)** - Reporting security vulnerabilities
+- **[GitHub Repository](https://github.com/Carme99/bug-free-umbrella)** - Source code and issues
+
+---
+
+## ☔ What's New in v3.0.3 "Drizzle"
+
+The latest release focuses on **wiki version reference fixes**:
 
 ✨ **Highlights:**
-- 🐛 **2 Critical Bug Fixes** - Syntax errors resolved
-- 📚 **19 Scripts Enhanced** - PowerShell best practices applied
-- 📖 **New Navigation Guide** - Find scripts instantly
-- 🔒 **Better Error Handling** - BitLocker scripts improved
-- ⚡ **Performance Boost** - Array operations optimized
-- 📝 **Weather-Themed Releases** - Fun codenames (☔ Drizzle, 🌧️ Shower, ⛈️ Thunderstorm, 🌪️ Hurricane, 🌈 Rainbow)
+- 📝 **Wiki Version References Updated:** Corrected outdated v2.1.0 "Rainbow" 🌈 references to v3.0.2 "Drizzle" ☔
+  - Updated wiki/Home.md with all version references
+  - Fixed wiki/Script-Catalog.md version references
+  - Corrected wiki/WIKI-SETUP.md and wiki/Getting-Started.md footer metadata
+- 🔢 **Wiki Version Incremented:** 1.0.0 → 1.1.0 to track documentation updates
+- ✨ **Better Consistency:** All wiki pages now reference the correct current release
 
-**See the [Changelog](https://github.com/Carme99/bug-free-umbrella/blob/main/CHANGELOG.md) for full details**
+**Previous Release:** [v3.0.2 "Drizzle" ☔](../CHANGELOG.md#302---2026-01-03--drizzle---documentation-cleanup) - Documentation cleanup and broken link fixes
+
+**[Read Full Changelog →](../CHANGELOG.md#303---2026-01-04--drizzle---wiki-version-reference-fix)**
+
+### Recent Major Releases
+- ☔ **[v3.0.3 "Drizzle"](../CHANGELOG.md#303---2026-01-04--drizzle---wiki-version-reference-fix)** (2026-01-04) - Wiki version reference fix
+- ☔ **[v3.0.2 "Drizzle"](../CHANGELOG.md#302---2026-01-03--drizzle---documentation-cleanup)** (2026-01-03) - Documentation cleanup
+- ☔ **[v3.0.1 "Drizzle"](../CHANGELOG.md#301---2025-12-31--drizzle---bug-fix-release)** (2025-12-31) - Bug fixes
+- 🌪️ **[v3.0.0 "Hurricane"](../CHANGELOG.md#300---2025-12-30--hurricane---repository-restructure)** (2025-12-30) - Repository restructure
+- 🌧️ **[v2.2.0 "Shower"](../CHANGELOG.md#220---2025-12-28--shower---navigation--usability-improvements)** (2025-12-28) - Navigation improvements
 
 ---
 
 ## 🎯 I Want To...
 
-Quick reference to accomplish specific tasks:
+Quick links to accomplish specific tasks:
 
-| I Want To... | Where to Look |
-|--------------|---------------|
-| **Get started with the scripts** | [Getting Started](Getting-Started) - Choose your role-based path |
-| **Find a specific type of script** | [Script Catalog](Script-Catalog) - Browse all 260+ scripts by category |
-| **See how to use a script** | [Script Examples](Script-Examples) - Detailed examples with outputs |
-| **Follow a complete process** | [Workflows](Workflows) - End-to-end guides (compliance, winget, BitLocker) |
-| **Fix an issue** | [Troubleshooting](Troubleshooting) - Common problems and solutions |
-| **Sync Intune groups** | [Intune Sync Guide](Intune-Sync-Guide) - User to device group sync |
-| **Monitor Azure DevOps** | [Script Catalog](Script-Catalog#devops--cicd) - Pipeline monitoring scripts |
-| **Check Intune compliance** | [Script Catalog](Script-Catalog#intune-management) - Device compliance tools |
-| **Auto-update applications** | [Script Catalog](Script-Catalog#winget-updates) - 40+ winget templates |
-| **Run compliance scans** | [Script Catalog](Script-Catalog#advanced-security) - Multi-framework scanning |
+| Task | Where to Find It |
+|------|------------------|
+| **Find a specific script** | Browse the **[Script Catalog](Script-Catalog)** or search the **[repository](https://github.com/Carme99/bug-free-umbrella/tree/main/scripts)** |
+| **See script examples** | Check **[Script Examples](Script-Examples)** page |
+| **Learn basic usage** | Start with **[Getting Started](Getting-Started)** |
+| **Follow a complete workflow** | Visit **[Workflows](Workflows)** page |
+| **Fix an issue** | Check **[Troubleshooting](Troubleshooting)** |
+| **Deploy Azure Virtual Desktop** | See **[Azure Virtual Desktop](Azure-Virtual-Desktop)** guide |
+| **Build ACG images** | Follow **[ACG Image Builder](Azure-Compute-Gallery-Image-Builder)** workflow |
+| **Check what's new** | Read the **[Changelog](../CHANGELOG.md)** |
 
 ---
 
 ## 💡 Tips for Using This Wiki
 
 ### Navigation
-- 📑 **Use the sidebar** (left) for quick navigation between major sections
+- 📑 **Use the sidebar** for quick access to available documentation pages
 - 🔍 **Use search** (top) to find specific scripts, topics, or keywords
-- 🔗 **Follow links** - Pages are cross-linked for easy navigation
+- 📍 **Browse the catalog** - The [Script Catalog](Script-Catalog) is your main navigation tool
 - 🏠 **Return here** anytime by clicking "Home" in the sidebar
 
 ### Finding Scripts
-1. **By Category** - Browse [Script Catalog](Script-Catalog) organized by 20 categories
-2. **By Task** - Check the "I Want To..." table above
-3. **By Search** - Use the search bar to find by name or keyword
-4. **By Example** - See [Script Examples](Script-Examples) for real-world usage
+1. **[Script Catalog](Script-Catalog)** - Browse all 260+ scripts organized by directory structure
+2. **[Repository Folders](https://github.com/Carme99/bug-free-umbrella/tree/main/scripts)** - Navigate the actual script directories
+3. **Search** - Use GitHub's search or the wiki search to find by name or keyword
 
 ### Learning Path
+**Beginner?** Follow this path:
+1. **[Getting Started](Getting-Started)** - Set up your environment and learn basics
+2. **[Script Examples](Script-Examples)** - See how scripts work in practice
+3. **[Workflows](Workflows)** - Follow complete end-to-end processes
 
-**🔰 Beginner?** Follow this path:
-1. [Getting Started](Getting-Started) - Set up your environment and run your first script
-2. [Script Examples](Script-Examples) - See how scripts work with detailed examples
-3. [Workflows](Workflows) - Follow complete processes step-by-step
+**Intermediate?** Try this:
+1. **[Script Catalog](Script-Catalog)** - Browse all available scripts
+2. **[Workflows](Workflows)** - Deploy complex scenarios
+3. **[Azure Virtual Desktop](Azure-Virtual-Desktop)** - Advanced deployment guides
 
-**📈 Intermediate?** Try this:
-1. [Script Catalog](Script-Catalog) - Browse all 260+ scripts by category
-2. [Workflows](Workflows) - Deploy complex scenarios (compliance audits, winget updates)
-3. Explore category-specific scripts for your environment
-
-**🚀 Advanced?** Check out:
-1. [Script Catalog](Script-Catalog) - Advanced scripts (security scanning, cloud infrastructure)
-2. Modify scripts for your specific needs
-3. Contribute improvements via [GitHub Pull Requests](https://github.com/Carme99/bug-free-umbrella/pulls)
+**Advanced?** Check out:
+1. **[Changelog](../CHANGELOG.md)** - Stay current with latest changes
+2. **[Contributing](../CONTRIBUTING.md)** - Help improve the repository
+3. **Repository code** - Explore the scripts directly
 
 ---
 
@@ -164,13 +231,13 @@ Quick reference to accomplish specific tasks:
 
 | Question Type | Where to Go |
 |---------------|-------------|
-| "How do I use this script?" | [Script Examples](Script-Examples) |
-| "Something's not working" | [Troubleshooting](Troubleshooting) |
-| "How do I set this up?" | [Getting Started](Getting-Started) |
-| "What scripts are available?" | [Script Catalog](Script-Catalog) |
-| "What's the complete process?" | [Workflows](Workflows) |
+| "How do I use this script?" | [Script Examples](Script-Examples) ✅ |
+| "Something's not working" | [Troubleshooting](Troubleshooting) ✅ |
+| "How do I set this up?" | [Getting Started](Getting-Started) ✅ |
+| "What's new?" | [📋 Changelog](../CHANGELOG.md) ✅ |
 | "I found a bug" | [GitHub Issues](https://github.com/Carme99/bug-free-umbrella/issues) |
-| "Security issue" | [Security Policy](https://github.com/Carme99/bug-free-umbrella/blob/main/SECURITY.md) |
+| "I want to contribute" | [Contributing Guide](../CONTRIBUTING.md) |
+| "Security issue" | [Security Policy](../SECURITY.md) |
 
 ---
 
@@ -180,46 +247,26 @@ Quick reference to accomplish specific tasks:
 - **[Issues & Requests](https://github.com/Carme99/bug-free-umbrella/issues)** - Report bugs, request features
 - **[Pull Requests](https://github.com/Carme99/bug-free-umbrella/pulls)** - Active development
 - **[Releases](https://github.com/Carme99/bug-free-umbrella/releases)** - Download releases
-- **[Changelog](https://github.com/Carme99/bug-free-umbrella/blob/main/CHANGELOG.md)** - Full version history
-- **[Contributing Guide](https://github.com/Carme99/bug-free-umbrella/blob/main/CONTRIBUTING.md)** - How to contribute
 - **[Claude Code](https://github.com/anthropics/claude-code)** - Tool used to create these scripts
-
----
-
-## 🚧 Coming Soon
-
-We're continuously expanding this wiki! Future additions include:
-
-**Phase 2: Category Deep-Dive Pages**
-- Individual pages for each of the 20 script categories
-- Detailed parameter documentation
-- Advanced usage scenarios
-
-**Phase 3: Enhanced Content**
-- FAQ - Frequently asked questions
-- Common Use Cases - Find scripts by task
-- Best Practices - PowerShell and deployment tips
-- Architecture - How scripts are organized
-- Custom Development - Building your own scripts
-
-**Want to help?** Check out the [Contributing Guide](https://github.com/Carme99/bug-free-umbrella/blob/main/CONTRIBUTING.md)!
 
 ---
 
 ## 🤖 About This Project
 
-Bug-Free Umbrella is a comprehensive collection of PowerShell scripts for enterprise IT management, created with the assistance of [Claude Code](https://github.com/anthropics/claude-code).
+Bug-Free Umbrella is a comprehensive collection of PowerShell scripts for enterprise IT management, created and maintained by a solo developer using [Claude Code](https://github.com/anthropics/claude-code).
 
 **Licensed under:** Apache License 2.0
 
-**Maintained by:** The Bug-Free Umbrella Team
+**Maintained by:** Solo developer with Claude Code
 
 **Created with:** [Claude Code](https://github.com/anthropics/claude-code) - Anthropic's official CLI for Claude AI
 
 ---
 
-**Last Updated:** 2025-12-30
+**Last Updated:** 2026-01-04
 
-**Wiki Version:** 1.0.1
+**Wiki Version:** 1.1.0
 
-**Corresponds to Release:** v2.1.0 "Rainbow" 🌈
+**Corresponds to Release:** v3.0.3 "Drizzle" ☔
+
+**[📋 View Full Changelog →](../CHANGELOG.md)**

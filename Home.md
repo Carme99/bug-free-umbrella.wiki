@@ -2,7 +2,7 @@
 
 Welcome to the comprehensive documentation for Bug-Free Umbrella - a collection of 260+ PowerShell scripts for enterprise IT management!
 
-> **Latest Release:** [v3.3.0 "Rainfall" ☔](https://github.com/Carme99/bug-free-umbrella/blob/main/CHANGELOG.md#303---2026-01-04--drizzle---wiki-version-reference-fix) - Wiki version reference fixes!
+> **Latest Release:** [v3.3.0 "Rainfall" 🌧️](https://github.com/Carme99/bug-free-umbrella/blob/main/CHANGELOG.md#330---2026-01-08-%EF%B8%8F-rainfall---m365-user-management-toolkit) - Wiki version reference fixes!
 >
 > 📋 **[View Full Changelog →](https://github.com/Carme99/bug-free-umbrella/blob/main/CHANGELOG.md)** | 📦 **[GitHub Releases](https://github.com/Carme99/bug-free-umbrella/releases)**
 
